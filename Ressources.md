@@ -1,6 +1,6 @@
 # Liste des ressources
-### Flutter
+## Flutter
 * [Installer Flutter](https://docs.flutter.dev/get-started/install)
 
-### Git
+## Git
 * [gitignore](https://toptal.com/developers/gitignore)
