@@ -2,5 +2,13 @@
 ## Flutter
 * [Installer Flutter](https://docs.flutter.dev/get-started/install)
 
-## Git
-* [gitignore](https://toptal.com/developers/gitignore)
+## Firebase
+* [Firebase](https://#)
+* [Console Firebase](https://#)
+* [FlutterFire](https://#)
+
+## Dart
+* [Coder en dart](https://#)
+
+## Configuration du projet
+* [Gitignore générateur](https://toptal.com/developers/gitignore)
