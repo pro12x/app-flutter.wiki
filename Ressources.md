@@ -3,12 +3,13 @@
 * [Installer Flutter](https://docs.flutter.dev/get-started/install)
 
 ## Firebase
-* [Firebase](https://#)
-* [Console Firebase](https://#)
-* [FlutterFire](https://#)
+* [Firebase](https://https://firebase.google.com/)
+* [Console Firebase](https://console.firebase.google.com/)
+* [FlutterFire](https://firebase.flutter.dev)
+* [Signature debug application android](https://developers.google.com/android/guides/client-auth)
 
 ## Dart
 * [Coder en dart](https://#)
 
 ## Configuration du projet
-* [Gitignore générateur](https://toptal.com/developers/gitignore)
+* [Gitignore générateur](https://www.gitignore.io/)
